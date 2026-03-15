@@ -1,0 +1,17 @@
+# Environment variables
+.env
+
+# Node.js
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Large database files
+db_setup/riski.sql
+db_setup/ris_old.sql
+db_setup/setup_database_and_user.sql
+
+# OS files
+.DS_Store
+Thumbs.db
